@@ -1,0 +1,3 @@
+{"id": "evt-1", "timestamp": "2023-10-27T10:00:00Z", "source": "auth-service", "type": "login_failed", "severity": "high", "user": "admin", "ip_address": "192.168.1.10"}
+{"id": "evt-2", "timestamp": "2023-10-27T10:00:05Z", "source": "auth-service", "type": "login_success", "severity": "info", "user": "user1", "ip_address": "10.0.0.5"}
+{"id": "evt-3", "timestamp": "2023-10-27T10:01:00Z", "source": "firewall", "type": "connection_deny", "severity": "low", "ip_address": "45.33.22.11"}

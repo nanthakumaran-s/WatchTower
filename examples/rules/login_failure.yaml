@@ -1,0 +1,15 @@
+id: "rule-101"
+version: "1.0"
+name: "High Severity Login Failure"
+description: "Detects failed logins with high severity"
+severity: "high"
+window: 60s
+threshold: 1
+conditions:
+  all:
+    - field: "type"
+      operator: "eq"
+      value: "login_failed"
+    - field: "severity"
+      operator: "eq"
+      value: "high"

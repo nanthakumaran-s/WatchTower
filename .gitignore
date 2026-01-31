@@ -1,0 +1,15 @@
+# Binaries
+/watchtower
+
+# Database
+alerts.db
+
+# OS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+
+# Dependencies
+vendor/
